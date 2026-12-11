@@ -1,0 +1,88 @@
+body {
+    background-image: url(/img/Fundo\ Cinematográfico\ de\ Streaming\ em\ Vermelho.png);
+    background-attachment: fixed;
+    background-size: 100%;
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+}
+
+.carousel-indicators .active {
+    background-color: red;
+}
+
+.btn-danger {
+    background-color: red;
+} 
+
+.filmeimg {
+    width: 15rem;
+    border-radius: 3%;
+}
+
+.filmeimg2 {
+    width: 31rem;
+    padding: 4%;
+    border-radius: 6%;
+}
+
+.card-title {
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 200%;
+}
+
+.textcard {
+    font-size: 250%;
+}
+
+.todoscards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.cartazbreve {
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 400%;
+}
+
+.footer {
+    background-color: #111;
+    color: #fff;
+    padding: 35px 20px 15px;
+    text-align: center;
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+}
+
+.footer-content h2 {
+    color: #e50914;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.footer-content p {
+    color: #ccc;
+    font-size: 14px;
+    margin: 8px 0;
+}
+
+.footer-bottom {
+    border-top: 1px solid #333;
+    margin-top: 25px;
+    padding-top: 15px;
+    font-size: 12px;
+    color: #888;
+}
+
+.footer-content strong {
+    color: #fff;
+}
+
